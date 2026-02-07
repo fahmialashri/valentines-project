@@ -1,0 +1,81 @@
+{
+  "app": {
+    "title": "Paper Plane Valentine",
+    "brand": "Rebahankuy Studio"
+  },
+  "music": {
+    "src": "/valentines.mp3",
+    "volume": 0.5,
+    "loop": true
+  },
+  "person": {
+    "name": "Eka Nofia Syafitri",
+    "shortName": "Eka",
+    "verificationLine": "A paper plane for {name}... Is that you?"
+  },
+  
+  "ui": {
+    "microcopy": {
+      "scene1Hint": "It looks like there's a letter...",
+      "verifyTop": "For {name}...",
+      "verifyBottom": "Is that you?",
+      "yesMe": "Yes, that's me",
+      "notMe": "that's not me",
+      "ticketHint": "click here",
+      "flowerHint": "click here",
+      "scene3HintLocked": "",
+      "scene3HintUnlocked": "click to see more"
+    }
+  },
+  "gallery": {
+    "leftPanelTitle": "Memories",
+    "items": [
+      { "type": "image", "src": "/media/memory-1.jpg", "alt": "Memory 1" },
+      { "type": "video", "src": "/media/memory-1.mp4", "alt": "Memory video 1" },
+      { "type": "image", "src": "/media/memory-2.jpg", "alt": "Memory 2" }
+    ]
+  },
+  "letter": {
+    "polaroid": {
+      "src": "/eka.png",
+      "caption": "Us, in every timeline."
+    },
+    "ticket": {
+      "label": "Ticket",
+      "miniText": "Tap for the invite"
+    }
+  },
+  "flowerBouquet": {
+    "titleTop": "For you",
+    "titleBottom": "my love",
+    "sub": "a little bouquet, a lot of feelings.",
+    "cta": "click to go back"
+  },
+  "dateInvitation": {
+    "title": "Valentine Date Invitation",
+    "dateTimeISO": "2026-02-14T19:00:00+07:00",
+    "timezoneLabel": "WIB",
+    "itinerary": [
+      { "time": "18:00", "title": "Pickup", "detail": "I’ll come get you—no stress, just vibes." },
+      { "time": "19:00", "title": "Restaurant", "detail": "Reserved table + dessert surprise." },
+      { "time": "21:00", "title": "After Party", "detail": "City lights, music, and a slow walk." }
+    ],
+    "question": "Will you be my valentine?"
+  },
+  "fullLetter": {
+    "title": "Happy Valentine Day",
+    "timeline": [
+      { "type": "image", "src": "/eka.png", "alt": "Photo 1" },
+      { "type": "video", "src": "/media/letter-2.mp4", "alt": "Video 2" },
+      { "type": "image", "src": "/media/letter-3.jpg", "alt": "Photo 3" }
+    ]
+  },
+  "unlockedLongNarrative": {
+    "title": "Unlocked Letter",
+    "paragraphs": [
+      "Ka, belakangan ini aku banyak menghabiskan waktu dengan pikiranku sendiri, mencoba memahami kalau hidup nggak selamanya harus tentang mengejar atau menuntut jawaban instan. Kadang, hal-hal terbaik dalam hidup justru datang saat kita berhenti berlari dan mulai menikmati setiap langkah yang ada di depan mata. In this chaotic world, you are the constant I’d always want to keep. Aku nggak mau lagi terburu-buru atau memaksakan keadaan, because I truly believe that what’s meant for us will always find its way back, no matter how far it wanders.",
+      "Anggap saja tiket dan bunga ini bukan sekadar hadiah musiman, tapi sebuah simbol kecil kalau aku masih di sini. Namun dengan versi diriku yang jauh lebih tenang dan dewasa dalam memandang kita. Aku ingin memberikan ruang bagi kita berdua untuk bernapas dan tumbuh tanpa tekanan, membiarkan semuanya mengalir sesuai ritme yang seharusnya. I’m giving us a chance to let everything grow at its own pace, without the fear of falling behind, because the best stories aren't written in a rush.",
+      "Terima kasih sudah menjadi sosok yang sangat berharga untuk tetap aku tunggu, meskipun dalam diam yang lebih terjaga. Aku harap pesan ini bisa sampai ke kamu dengan kehangatan yang sama seperti saat aku mencoba menyusun setiap katanya. Happy Valentine’s Day, Eka. I hope your day is as beautiful as the peace I find when I think of you, and may your heart always find its way to be happy."
+    ]
+  }
+}
